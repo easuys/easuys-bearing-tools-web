@@ -8,4 +8,4 @@ Files:
 - `index.html`: the page (static, no scripts);
 - `CNAME`: the custom domain for GitHub Pages.
 
-© EA Suys. The results are an engineering check, not a foundation design.
+© EA Suys BV. Alle rechten voorbehouden. All rights reserved. The results are an engineering check, not a foundation design.
